@@ -19,22 +19,22 @@
     [Experience Discovery Service UI (XDS UI)](https://github.com/OpenLXP/openlxp-xds-ui)
 
 # Personas
-### * System Operator
-### * Experience Owner
-### * Experience Manager
-### * Experience Participant
-###     * Experience Facilitator
-###     * Experience Consumer
+* System Operator
+* Experience Owner
+* Experience Manager
+* Experience Participant
+* Experience Facilitator
+* Experience Consumer
 
 # Workflow
-### * System Installation
-### * System Configuration
-### * System Validation
-### * System Interoperability
-### * System Monitoring
-### * Experience Indexing
-### * Experience Management
-### * Experience Discovery
-### * Experience Access
-### * Experience Reporting
+* System Installation
+* System Configuration
+* System Validation
+* System Interoperability
+* System Monitoring
+* Experience Indexing
+* Experience Management
+* Experience Discovery
+* Experience Access
+* Experience Reporting
 
