@@ -28,14 +28,14 @@ Experience Consumers represent a wide range of people and roles within an organi
 
 
 # Workflow
-* System Installation
-* System Configuration
-* System Validation
+The ECC team has identified the following high-level workflows based on the initial analysis of the ADL's system requirements.  Additional high-level workflows are likely to be identified as additional interviews and observations are conducted.
+* System Installation: Automated and manual operations required to download, extract, and deploy the system components comprising the ECC solution.
+* System Configuration: Automated and manual operations required to enable each system component and persona to interact with other system components and personas.
+* System Validation: 
 * System Interoperability
-* System Monitoring
-* Experience Indexing
-* Experience Management
-* Experience Discovery
-* Experience Access
-* Experience Reporting
-
+* System Monitoring: Automated and manual operations required to enable observation of system activity and resource consumption Cloud tech to scale.
+* Experience Indexing: Automated and manual operations required to collect, process, and store learning experience records in preparation for discovery.
+* Experience Management: Automated and manual operations required to modify and/or augment learning experience records to improve the discovery experience.
+* Experience Discovery: Automated and manual operations required to efficiently locate learning experience records with the highest possible level of accuracy and efficacy.
+* Experience Access: Automated and manual operations required to direct a persona to the optimal location for additional information and/or registration regarding the selected learning experience record.
+* Experience Reporting: Automated and manual operations required to gain insights into persona activity and learning record consumption.
