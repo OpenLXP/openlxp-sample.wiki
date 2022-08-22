@@ -17,7 +17,9 @@ ECC is deployed and integrated using microservices approach for each component. 
 **Integration: Deploying an Experience Index Agent to Contribute to the ADL ECC IOC**
 
 Experience Index Agents are implemented using docker-compose. Experience Index Agents is configurable to allow any organizations to connect to their source repository. This is done by configurable API endpoints for the metadata within the XIA Django administration page. Whether the new organization exports CSV files or has API endpoints integrated with their source repository, new source repositories can be added to OpenLXP. Docker-compose.yaml file presented below is a generic representation of the ECC docker-compose file that can be customized where <XSR> can be updated based on source repository.
-`version: "3"
+
+```terminal
+version: "3"
  
 services:
   db_xia_<XSR>:
@@ -118,7 +120,7 @@ services:
 networks:
   openlxp:
     external: true
-`
+```terminal
 
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
