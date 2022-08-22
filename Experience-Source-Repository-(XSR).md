@@ -120,7 +120,7 @@ services:
 networks:
   openlxp:
     external: true
-```terminal
+```
 
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
