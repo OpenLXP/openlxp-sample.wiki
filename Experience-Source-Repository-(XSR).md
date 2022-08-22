@@ -124,8 +124,10 @@ networks:
 
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
-* [edX](https://github.com/OpenLXP/openlxp-xia-edx)
+* edX (https://github.com/OpenLXP/openlxp-xia-edx)
 * JKO (https://github.com/OpenLXP/openlxp-xia-jko)
+* DAU (https://github.com/OpenLXP/openlxp-xia-dau)
+* AETC (https://github.com/OpenLXP/openlxp-xia-aetc)
 
 **Integration: Deploying an Experience Index Service for Local Use of the Full ECC Solution**
 
