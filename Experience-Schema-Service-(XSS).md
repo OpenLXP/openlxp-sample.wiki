@@ -1,2 +1,2 @@
 ## Installation
-## Configuration
+## [Configuration](https://github.com/OpenLXP/openlxp-xss#readme)
