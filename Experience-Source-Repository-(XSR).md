@@ -6,14 +6,15 @@
 
 ## How to Contribute?
 **Security, Networking, and Identity and Access Management**
+
 The necessary firewall ports for ECC, based on the specified component/infrastructure.
 
 
 **Deployment Scripts**
+
 ECC is deployed and integrated using microservices approach for each component. Although some components rely on others for the data to be transformed and pushed into the global catalog system, each component can be deployed independently. This allows for flexible configuration modifications based on each organization’s requirements. The Experience Index Agent and Notification components are python packages available on PyPi. Eventually, XIA and XIS syndication will be implemented. Organizations will have the options to syndicate data into the deployed ECC application or from ECC into a local index service. ECC allows any component to be deployed individually and connect to/from the ADL deployed ECC.
 
 Integration Use Case 1: Deploying an Experience Index Agent to Contribute to the ADL ECC IOC
-
 Experience Index Agents are implemented using docker-compose. Experience Index Agents is configurable to allow any organizations to connect to their source repository. This is done by configurable API endpoints for the metadata within the XIA Django administration page. Whether the new organization exports CSV files or has API endpoints integrated with their source repository, new source repositories can be added to OpenLXP. Docker-compose.yaml file presented below is a generic representation of the ECC docker-compose file that can be customized where <XSR> can be updated based on source repository.
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
