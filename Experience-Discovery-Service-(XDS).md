@@ -94,49 +94,7 @@ The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (
     `Active`: Whether this filter should be shown in the search results page.
 
 
-7. `Add sender email configuration`: Configure the sender email address from which conformance alerts are sent.
-
-
-8. `Add receiver email configuration`: 
-Add an email list to send conformance alerts. When the email gets added, an email verification email will get sent out. In addition, conformance alerts will get sent to only verified email IDs.
-
-
-9. `Add email configuration`: To create customized email notifications content.
-    
-    `Subject`:  Add the subject line for the email. The default subject line is "OpenLXP Conformance Alerts."
-
-    `Email Content`: Add the email content here. The  Email Content is an optional field. 	
-        Note: When the log type is Message, Message goes in this field. 
-
-    `Signature`: Add Signature here.
-
-    `Email Us`: Add contact us email address here.
-
-    `FAQ URL`: Add FAQ URL here.
-
-    `Unsubscribe Email ID`: Add email ID to which Unsubscriber will send the emails.
-
-    `Logs Type`: Choose how logs will get sent to the Owners/Managers. Logs can be sent in two ways Attachment or Message.
-
-    For Experience Index Agents, and Experience Index Services, choose Attachment as a log type.
-
-    For Experience Management Service and Experience discovery services, choose Message as a log type. 
-
-    `HTML File`: Upload the HTML file here, this HTML file helps to beautify the email body.
-
-    Please take the reference HTML file from the below path.
-
-    https://github.com/OpenLXP/openlxp-notifications/blob/main/Email_Body.html
-
-    In the above reference HTML file, feel free to add your HTML design for the email body.
-
-        Note: Do not change the variables below as they display specific components in the email body.
-
-        <p>{paragraph:}</p>
-        {signature:}
-        <a href="mailto: {email_us:}">
-        <a href="{faq_url:}" >
-        <a href="mailto: {unsubscribe:}">
+7.  Additional configuration settings for XDS and subcomponents (such as Authentication or Notifications) can be found on in the XDS Backend GitHub repository.
 
 ## [XDS UI](https://github.com/OpenLXP/openlxp-xds-ui)
 ### Installation
