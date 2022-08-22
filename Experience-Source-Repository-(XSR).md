@@ -7,6 +7,62 @@
 ## How to Contribute?
 **Security, Networking, and Identity and Access Management**
 The necessary firewall ports for ECC, based on the specified component/infrastructure.
+Experience Index Agent (XIA)         
+:22 (per IP)
+
+:443 Public
+
+:8000 (per IP)  All Traffic
+
+
+
+Experience Index Service (XIS)        
+:22 (per IP)
+
+:443 Public
+
+:8100 (per IP)  All Traffic
+
+
+
+Experience Search Engine (XSE)      
+:22 (per IP)
+
+:443 Public
+
+:9200 (per IP)  All Traffic
+
+
+
+Experience Schema Service (XSS)   
+:22 (per IP)
+
+:443 Public
+
+:8080 (per IP)  All Traffic
+
+
+
+Experience Discovery Service (XDS)           
+:22 (per IP)
+
+:443 (per IP)
+
+:8000 (per IP)
+
+:3000 (per IP)  All Traffic
+
+
+
+Experience Management Service (XMS)      
+:22 (per IP)
+
+:443 Public
+
+:8000 (per IP)
+
+:3000 (per IP)  All Traffic
+
 **Deployment Scripts**
 ECC is deployed and integrated using microservices approach for each component. Although some components rely on others for the data to be transformed and pushed into the global catalog system, each component can be deployed independently. This allows for flexible configuration modifications based on each organization’s requirements. The Experience Index Agent and Notification components are python packages available on PyPi. Eventually, XIA and XIS syndication will be implemented. Organizations will have the options to syndicate data into the deployed ECC application or from ECC into a local index service. ECC allows any component to be deployed individually and connect to/from the ADL deployed ECC.
 
