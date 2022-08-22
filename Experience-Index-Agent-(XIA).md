@@ -28,7 +28,7 @@ INSTALLED_APPS = [
         ....
 ]
 
-## [Configuration](https://github.com/OpenLXP/openlxp-xia-sample#readme)
+## Configuration
 
 1. On the Admin page, log in with the admin credentials 
 
@@ -48,7 +48,7 @@ INSTALLED_APPS = [
     (Note: Replace localhost with the XIS Host)
 
 
-3.  `Add xia configuration` : Configure Experience Index Agents(XIA):
+3.  `Add xia configuration`: Configure Experience Index Agents(XIA):
 
     `Publisher`: Agent Name
     
@@ -71,9 +71,9 @@ INSTALLED_APPS = [
     
     `Overwrite`: Check the box if existing values need to be overwritten.
 
-## Running ETL Pipeline:
+## Running ETL Pipeline
 
-ETL or EVTVL (Extract-Transform-Load) Pipeline can be run through two ways:
+ETL or E-V-T-V-L (Extract-Transform-Load) Pipeline can be run through two ways:
 
 1. Through API Endpoint:
 To run ETL tasks run below API:
@@ -82,4 +82,4 @@ To run ETL tasks run below API:
 (Note: Change localhost with XIA host)
 
 2. Periodically through celery beat: 
- On the admin page add periodic task and it's schedule. On selected time interval celery task will run.
+ On the admin page add periodic task and a schedule. On the selected time interval the celery task will be run automatically.
