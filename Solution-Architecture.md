@@ -1,4 +1,4 @@
-# Components
+> # Components
 ### 1. Experience Source Repository (XSR)
 
 ### 2. [Experience Schema Service (XSS)](https://github.com/OpenLXP/openlxp-xss)
