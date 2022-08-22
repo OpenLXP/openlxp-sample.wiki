@@ -4,7 +4,7 @@
 * In the case of the ECC project it is likely that we will see multiple system operators responsible for installation, configuration, and monitoring of various components of the system.  For example, the organization responsible for a particular Experience Source Repository (XSR) may also be the system operator for the corresponding Experience Index Agent (XIA) due to the organization's security/access policy with respect to their environment.
 * In the case of the ECC project the team initially expects that there will be a small number of Experience Owners for each Experience Source Repository (XSR), augmented with a number of Experience Managers who perform any necessary manual work required to maintain or enhance learning experience records.  However, these assumptions and even the owner/manager personas themselves are likely to change as the project progresses and more is learned about the actual people who will be interacting with the solution, their roles, and their scope of responsibilities.
 
-## How to Contribute?
+## Installation
 **Security, Networking, and Identity and Access Management**
 
 The necessary firewall ports for ECC, based on the specified component/infrastructure.
