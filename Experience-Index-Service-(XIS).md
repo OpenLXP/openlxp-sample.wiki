@@ -83,3 +83,26 @@ A XIS can syndicate its composite records to another XIS. One or more facets/dim
     `Filter records`: The filter record objects to use when filtering records to send to this XIS
 
     `Filter metadata`: The filter metadata objects to use when filtering metadata to send to this XIS
+
+
+## Running Tasks
+XIS has 3 workflows that can be run.  Consolidation and loading of Metadata and Supplemental Metadata into Compositing Ledger then loading it into XSE.  XIS Upstream Syndication.  And XIS Downstream Syndication.  They can each be triggered 2 ways:
+
+1. Through API Endpoints:
+    For consolidating records to the Composite Ledger and loading it into XSE:
+    
+    http://localhost:8080/api/xis-workflow
+
+    For Upstream Syndication:
+
+    http://localhost:8080/api/upstream-workflow
+
+    For Downstream Syndication:
+
+    http://localhost:8080/api/downstream-workflow
+        
+    **Note: Change localhost with XIS host**
+
+2. Periodically through celery beat: 
+
+    On the admin page add periodic task and a schedule. On the selected time interval celery task will run the task.
