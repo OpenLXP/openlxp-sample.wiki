@@ -105,4 +105,4 @@ XIS has 3 workflows that can be run.  Consolidation and loading of Metadata and 
 
 2. Periodically through celery beat: 
 
-    On the admin page add periodic task and a schedule. On the selected time interval celery task will run the task.
+    On the admin page add periodic task and a schedule. Select the workflow to run from the Task (registered) dropdown list.  On the selected time interval celery task will run the task.
