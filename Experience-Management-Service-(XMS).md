@@ -117,7 +117,7 @@ Add an email list to send conformance alerts. When the email gets added, an emai
 ### Configuration
 This project makes use of globally available environment variables. Below are the required environment variables required for this project.
 
-#### **REACT_APP_XIS_CATALOGS_API**
+**REACT_APP_XIS_CATALOGS_API**
 
 This is the root API endpoint used by the application to access XIS catalogs.
 
@@ -125,7 +125,7 @@ This is the root API endpoint used by the application to access XIS catalogs.
 http://<YOUR_BACKEND_ENDPOINT>/api/catalogs/
 ```
 
-#### **REACT_APP_XIS_COMPOSITELEDGER_API**
+**REACT_APP_XIS_COMPOSITELEDGER_API**
 
 This is the endpoint for accessing the XIS compositeledger.
 
@@ -133,7 +133,7 @@ This is the endpoint for accessing the XIS compositeledger.
 http://<YOUR_BACKEND_ENDPOINT>/es-api/
 ```
 
-#### **REACT_APP_XIS_EXPERIENCES_API**
+**REACT_APP_XIS_EXPERIENCES_API**
 
 This is the root API endpoint used by the application to access XIS experiences. 
 
@@ -142,7 +142,7 @@ http://<YOUR_BACKEND_ENDPOINT>/api/experiences/
 ```
 
 
-#### **.env Template**
+**.env Template**
 
 ```text
 REACT_APP_XIS_CATALOGS_API=<YOUR_BACKEND_ENDPOINT>/api/catalogs/
