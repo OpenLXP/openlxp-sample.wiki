@@ -82,4 +82,5 @@ To run ETL tasks run below API:
 (Note: Change localhost with XIA host)
 
 2. Periodically through celery beat: 
- On the admin page add periodic task and a schedule. On the selected time interval the celery task will be run automatically.
+
+    On the admin page add periodic task and a schedule. On the selected time interval the celery task will be run automatically.
