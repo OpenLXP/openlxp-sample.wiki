@@ -1,7 +1,6 @@
-## About 
-The Experience Schema Service maintains referential representations of domain entities, as well as transformational mappings that describe how to convert an entity from one particular schema representation to another.
+## About
 
-This component responsible for managing pertinent object/record metadata schemas, and the mappings for transforming records from a source metadata schema to a target metadata schema. This component will also be used to store and link vocabularies from stored schema.
+The Experience Schema Service ([XSS](https://github.com/OpenLXP/openlxp-xss)) component is responsible for managing pertinent object/record metadata schemas, and the mappings for transforming records from a source metadata schema to a target metadata schema. This component will also be used to store and link vocabularies from stored schema.
 
 ## Installation
 1. Clone the Github repository:
@@ -14,7 +13,7 @@ This component responsible for managing pertinent object/record metadata schemas
 
 3. Run command to install all the requirements from requirements.txt 
     
-    docker-compose build.
+    docker-compose build .
 
 4. Once the installation and build are done, run the below command to start the server.
     
@@ -24,7 +23,7 @@ This component responsible for managing pertinent object/record metadata schemas
     
     http://localhost:8000/admin (replace localhost with server IP)
 
-## [Configuration](https://github.com/OpenLXP/openlxp-xss#readme)
+## Configuration
 1. On the Admin page, log in with the admin credentials 
 
 
