@@ -124,6 +124,8 @@ networks:
 
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
+* [edX](https://github.com/OpenLXP/openlxp-xia-edx)
+
 **Integration: Deploying an Experience Index Service for Local Use of the Full ECC Solution**
 
 The Experience Index Service is implemented using docker-compose. Clone the XIS Github repository and run ‘docker-compose up -d’. XIS component is developed to allow syndication with other XIS components. System Operators can run their own XIS if they choose to. Whether it is external to Platform One or internal, any organization can pull or push data into/from other XIS components.
