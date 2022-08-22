@@ -101,35 +101,59 @@ The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (
 
 1. Clone the project
 
-```terminal
-git clone git clone git@github.com:OpenLXP/openlxp-xds-ui.git
-```
+    ```terminal
+    git clone git clone git@github.com:OpenLXP/openlxp-xds-ui.git
+    ```
 
 2. Install yarn
 
-This project uses yarn as the package manager. If you already have yarn installed or are using a different package manager feel free to skip this step.
+    This project uses yarn as the package manager. If you already have yarn installed or are using a different package manager feel free to skip this step.
 
-> Start by installing yarn globally
+    > Start by installing yarn globally
 
-```terminal
-npm install -g yarn
-```
+    ```terminal
+    npm install -g yarn
+    ```
 
-> Verify yarn was installed
+    > Verify yarn was installed
 
-```terminal
-yarn -version
-```
+    ```terminal
+    yarn -version
+    ```
 
 3. Install project dependencies
 
-> Installs all requirements for development
+    > Installs all requirements for development
 
-```terminal
-yarn
-```
+    ```terminal
+    yarn
+    ```
 
-4. Update .env file
+4. Run the project
+
+    > Run the project in development mode
+
+    ```terminal
+    yarn dev
+    ```
+
+5. Run the project in production mode
+
+    > Build the docker image
+
+    ```terminal
+    docker build -t openlxp-xds-ui .
+    ```
+
+    > Run the docker image
+
+    ```terminal
+    docker run -p 3000:3000 openlxp-xds-ui
+    ```
+
+### Configuration
+
+All configuration settings for XDS UI can be edited within an `.env` file
 
 The `.env` file can be found in the root directory of the project folder
 
@@ -152,27 +176,3 @@ NEXT_PUBLIC_XAPI_LRS_SECRET=
 **NEXT_PUBLIC_XAPI_LRS_KEY**: The key for the LRS component
 
 **NEXT_PUBLIC_XAPI_LRS_SECRET**: The secret for the LRS component
-
-5. Run the project
-
-> Run the project in development mode
-
-```terminal
-yarn dev
-```
-
-6. Run the project in production mode
-
-> Build the docker image
-
-```terminal
-docker build -t openlxp-xds-ui .
-```
-
-> Run the docker image
-
-```terminal
-docker run -p 3000:3000 openlxp-xds-ui
-```
-
-### [Configuration](https://github.com/OpenLXP/openlxp-xds-ui#readme)
