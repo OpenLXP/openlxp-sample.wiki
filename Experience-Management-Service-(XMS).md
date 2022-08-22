@@ -1,11 +1,8 @@
 ## About 
-Experience Management Service (XMS) – the user interface facilitating modification and augmentation of records by learning experience owners and managers. This web application enables experience owners/managers to modify/augment experience metadata (i.e., the "admin portal"). 
+The Experience Management Service (XMS) provides interface facilitating modification and augmentation of records by learning experience owners and managers. This component is split into 2 parts; XMS Backend, which supplies APIs necessary to edit the metadata, and XMS UI, which provides a UI to simplify the process.  
+
 
 ## [XMS Backend](https://github.com/OpenLXP/openlxp-xms#readme)
-Experience Management Service (XMS) component
-Documenting assumptions is core to successful testing. The following are key assumptions in Deloitte’s approach to Operational Readiness Testing:
-Enterprise Course Catalog: OPENLXP-XMS ui: https://github.com/OpenLXP/openlxp-xms
-Enterprise Course Catalog: OPENLXP-XMS ui: https://github.com/OpenLXP/openlxp-xms-ui
 
 ### Installation
 1. Clone the Github repository:
