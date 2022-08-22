@@ -17,6 +17,109 @@ ECC is deployed and integrated using microservices approach for each component. 
 **Integration: Deploying an Experience Index Agent to Contribute to the ADL ECC IOC**
 
 Experience Index Agents are implemented using docker-compose. Experience Index Agents is configurable to allow any organizations to connect to their source repository. This is done by configurable API endpoints for the metadata within the XIA Django administration page. Whether the new organization exports CSV files or has API endpoints integrated with their source repository, new source repositories can be added to OpenLXP. Docker-compose.yaml file presented below is a generic representation of the ECC docker-compose file that can be customized where <XSR> can be updated based on source repository.
+`version: "3"
+ 
+services:
+  db_xia_<XSR>:
+    image: mysql:5.7
+    ports:
+      - '3306:3306'
+    environment:
+      MYSQL_DATABASE: "${DB_NAME}"
+      MYSQL_PASSWORD: "${DB_PASSWORD}"
+      MYSQL_ROOT_PASSWORD: "${DB_ROOT_PASSWORD}"
+      MYSQL_HOST: ''
+    networks:
+      - openlxp
+ 
+  app_xia_<XSR>:
+    build:
+      context: .
+    ports:
+      - "8000:8020"
+    command: >
+      sh -c ". /opt/app/start-app.sh"
+    environment:
+      DB_NAME: "${DB_NAME}"
+      DB_USER: "${DB_USER}"
+      DB_PASSWORD: "${DB_PASSWORD}"
+      DB_HOST: "${DB_HOST}"
+      DJANGO_SUPERUSER_USERNAME: "${DJANGO_SUPERUSER_USERNAME}"
+      DJANGO_SUPERUSER_PASSWORD: "${DJANGO_SUPERUSER_PASSWORD}"
+      DJANGO_SUPERUSER_EMAIL: "${DJANGO_SUPERUSER_EMAIL}"
+      BUCKET_NAME: "${BUCKET_NAME}"
+      AWS_ACCESS_KEY_ID: "${AWS_ACCESS_KEY_ID}"
+      AWS_SECRET_ACCESS_KEY: "${AWS_SECRET_ACCESS_KEY}"
+      AWS_DEFAULT_REGION: "${AWS_DEFAULT_REGION}"
+      REQUESTS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+      AWS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+      SECRET_KEY_VAL: "${SECRET_KEY_VAL}"
+      LOG_PATH: "${LOG_PATH}"
+      CELERY_BROKER_URL: "${CELERY_BROKER_URL}"
+      CELERY_RESULT_BACKEND: "${CELERY_RESULT_BACKEND}"
+    volumes:
+      - ./app:/opt/app/openlxp-xia-<XSR>
+    depends_on:
+      - db_xia_<XSR>
+    networks:
+      - openlxp
+ 
+  redis:
+    image: redis:alpine
+    networks:
+      - openlxp
+ 
+  celery:
+    build:
+      context: .
+    command: celery -A openlxp_xia_edx_project worker -l info --pool=solo
+    volumes:
+      - ./app:/opt/app/openlxp-xia-<XSR>
+    environment:
+      REQUESTS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+      AWS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+    env_file:
+      - ./.env
+    depends_on:
+      - db_xia_<XSR>
+      - redis
+      - app_xia_<XSR>
+    networks:
+      - openlxp
+    restart: on-failure
+ 
+  celery-beat:
+    build:
+      context: .
+    command: celery -A openlxp_xia_<XSR>_project beat --scheduler django_celery_beat.schedulers:DatabaseScheduler --loglevel=info --pidfile=/tmp/celerybeat.pid
+    volumes:
+      - ./app:/opt/app/openlxp-xia-<XSR>
+    environment:
+      REQUESTS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+      AWS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.pem'
+    env_file:
+      - ./.env
+    depends_on:
+      - db_xia_<XSR>
+      - redis
+      - app_xia_<XSR>
+    networks:
+      - openlxp
+    restart: on-failure
+ 
+  flower:
+    image: mher/flower:0.9.7
+    command: [ "flower", "--broker=redis://redis:6379/0", "--port=8888" ]
+    ports:
+      - 8888:8888
+    networks:
+      - openlxp
+ 
+networks:
+  openlxp:
+    external: true
+`
+
 System Operators can use the current implementations of edX, JKO, DAU, and AETC Experience Index Agents by pulling the code from below repositories. Each of these implementations demonstrates a catalog contribution from a distributed system to the ADL’s EDLM ECC deployment.
 
 **Integration: Deploying an Experience Index Service for Local Use of the Full ECC Solution**
