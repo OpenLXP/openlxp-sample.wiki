@@ -9,19 +9,7 @@ Enterprise Course Catalog: OPENLXP-XMS ui: https://github.com/OpenLXP/openlxp-xm
 ### Installation
 
 Clone Project
-git clone [git@github.com:OpenLXP/openlxp-xms-ui.git](mailto:git@github.com:OpenLXP/openlxp-xms-ui.git)
-
-Install Project Dependencies
-Start off by verifying that you have yarn installed.
-yarn -version
-If yarn is not installed use the following command to install it. This will install the yarn package manager globally on your system.
-
-global install
-npm install yarn -g
-
-Installation
-Clone Project
-git clone [git@github.com:OpenLXP/openlxp-xms-ui.git](mailto:git@github.com:OpenLXP/openlxp-xms-ui.git)
+`git clone` [git@github.com:OpenLXP/openlxp-xms-ui.git](mailto:git@github.com:OpenLXP/openlxp-xms-ui.git)
 
 Install Project Dependencies
 Start off by verifying that you have yarn installed.
