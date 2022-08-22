@@ -1,4 +1,7 @@
 ## About
+
+The Experience Search Engine (XSE) is comprised of search technology designed for optimal storage and retrieval of pertinent learning experience records maintained by the XIS.  It is currently assumed that the XSE will be an off-the-shelf solution (e.g., Elasticsearch).
+
 **Intended use**
 
 Intended use of this code is that a user could reference this code and architecture as boilerplate code to stand-up a search engine for their learning experience platform on OpenLXP.
