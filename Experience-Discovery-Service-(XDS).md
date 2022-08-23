@@ -5,6 +5,10 @@ The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (
 ## [XDS Backend](https://github.com/OpenLXP/openlxp-xds)
 ### Installation
 
+
+https://user-images.githubusercontent.com/27916526/186240161-ae51a16b-4d91-4609-a239-06782354a4cf.mp4
+
+
 1. Clone the Github repository:
 
     https://github.com/OpenLXP/openlxp-xds.git
