@@ -19,6 +19,6 @@ The ECC is a DoD-wide inventory of education and training assets that federate a
  **Figure 1 - ADL ECC System Architecture Overview**
 ![image](https://user-images.githubusercontent.com/78377530/186256842-2d255f12-4512-4fff-9619-57ed091c26fd.png)
 
-https://user-images.githubusercontent.com/78377530/186258219-9a437358-69c6-4c92-b131-043a7d8dfc08.mp4
+![image](https://user-images.githubusercontent.com/78377530/186258219-9a437358-69c6-4c92-b131-043a7d8dfc08.mp4)
 
 
