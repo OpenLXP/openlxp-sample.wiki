@@ -18,3 +18,20 @@ The ECC is a DoD-wide inventory of education and training assets that federate a
 
  **Figure 1 - ADL ECC System Architecture Overview**
 ![image](https://user-images.githubusercontent.com/78377530/186256842-2d255f12-4512-4fff-9619-57ed091c26fd.png)
+
+**1.1 	ADL Enterprise Architecture**
+The ADL’s Total Learning Architecture (TLA) data strategy includes three functional pillars—information about specific runtime performance outcomes (Learning Activity), a description of the domain in general (Experiences), and individuals’ aggregate records and personal descriptors over time (Learner Profile) —connected via a fourth pillar (Competencies) that creates a “common currency” for semantic interoperability across the other pillars.
+
+The current architectural goals are defined by the business objectives. Currently, siloed “course” or “experience” systems lead to various issues in accessing available learning opportunities and accessing course catalogs across organizational silos. This places the ECC’s scope squarely in the Experience pillar of the ADL’S TLA data strategy, highlighted in Figure 2 below. The business objective is to develop a portal that combines all of the local course catalogs across DoD into a single searchable director for greater accessibility at the time and place of need.
+
+**Figure 2 - ADL TLA Data Strategy**
+![image](https://user-images.githubusercontent.com/78377530/186260213-78410e83-bbfc-4017-9cd9-7aef1953fdbe.png)
+
+**2.1 ECC System Overview**
+The ECC is designed to offer flexibility in connecting to multiple source catalogs. Once invoked, the ECC Index Agents load the data into the Experience Index Service for a global search capability of ingested courses. Once the data has been stored within the XIS, data is pushed to Elasticsearch where high performance search engine is used to retrieve course data. Please refer to Figure 2 below for a visual representation of the components and connections comprising the ECC. While the figure depicts an AWS-hosted environment, the ECC can likely run on other major cloud providers (e.g., Azure, Google Cloud Platform) or on-premise environments with minor modifications. 
+
+**Figure 3 – ECC System Tiers**
+![image](https://user-images.githubusercontent.com/78377530/186260411-9b30f656-9c18-4183-9362-03da847bbd1e.png)
+
+**Figure 4 – ECC Infrastructure**
+![image](https://user-images.githubusercontent.com/78377530/186260444-647d5801-360b-4cc8-91f3-d7a52ddb2c5f.png)
