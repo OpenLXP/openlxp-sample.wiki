@@ -6,7 +6,7 @@ The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (
 ### Installation
 
 
-[VIDEO TUTORIAL](https://user-images.githubusercontent.com/27916526/186240161-ae51a16b-4d91-4609-a239-06782354a4cf.mp4)
+[VIDEO TUTORIAL: Configuring Python for OpenLXP Discovery Service Backend](https://user-images.githubusercontent.com/27916526/186240161-ae51a16b-4d91-4609-a239-06782354a4cf.mp4)
 
 
 1. Clone the Github repository:
