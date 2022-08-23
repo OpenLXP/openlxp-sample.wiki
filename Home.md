@@ -5,9 +5,9 @@ The project is open source, to allow editing and customization to fit the needs 
 # About
 There are 4 main areas of the OpenLXP project:
 * [XIA](https://github.com/OpenLXP/openlxp-sample/wiki/Experience-Index-Agent-(XIA)) - where the experiences are indexed by agents.
-* XIS - where the indexed experiences are stored.
-* XMS - where the experience metadata can be manually edited.
-* XDS - where the experiences can be discovered by end users.
+* [XIS](https://github.com/OpenLXP/openlxp-sample/wiki/Experience-Index-Service-(XIS)) - where the indexed experiences are stored.
+* [XMS](https://github.com/OpenLXP/openlxp-sample/wiki/Experience-Management-Service-(XMS)) - where the experience metadata can be manually edited.
+* [XDS](https://github.com/OpenLXP/openlxp-sample/wiki/Experience-Discovery-Service-(XDS)) - where the experiences can be discovered by end users.
 
 The ECC is a DoD-wide inventory of education and training assets that federate across local DoD networks and data sources, allowing personnel to use a single interface to access these resources, demonstrated in Figure 1 below. By providing a comprehensive catalog of online course content, the ECC will reduce duplications of effort for learners, training administrators, content developers, and acquisition personnel. ADL currently projects a heterogeneous mix of over 500 internal and external learning systems and environments, representing a near-corresponding amount of divergent learning experience metadata formats. An Enterprise Course Catalog should enable discovery of learning resources by DoD learners that enable access to these learning experiences and enable reporting of learning activities accomplished by such learners. 
 
