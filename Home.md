@@ -21,4 +21,5 @@ The ECC is a DoD-wide inventory of education and training assets that federate a
 
 https://user-images.githubusercontent.com/78377530/186258219-9a437358-69c6-4c92-b131-043a7d8dfc08.mp4
 
+https://www.youtube.com/watch?v=IGQBtbKSVhY
 
