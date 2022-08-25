@@ -23,7 +23,7 @@ The current architectural goals are defined by the business objectives. Currentl
 ![image](https://user-images.githubusercontent.com/78377530/186260213-78410e83-bbfc-4017-9cd9-7aef1953fdbe.png)
 
 ## ECC System Overview
-The ECC is designed to offer flexibility in connecting to multiple source catalogs. Once invoked, the ECC Index Agents load the data into the Experience Index Service for a global search capability of ingested courses. Once the data has been stored within the XIS, data is pushed to Elasticsearch where high performance search engine is used to retrieve course data. Please refer to Figure 3 below for a visual representation of the components and connections comprising the ECC. While the figure depicts an AWS-hosted environment, the ECC can likely run on other major cloud providers (e.g., Azure, Google Cloud Platform) or on-premise environments with minor modifications. 
+The ECC is designed to offer flexibility in connecting to multiple source catalogs. Once invoked, the ECC Index Agents load the data into the Experience Index Service for a global search capability of ingested courses. Once the data has been stored within the XIS, data is pushed to Elasticsearch where high performance search engine is used to retrieve course data. Please refer to Figure 3 below for a visual representation of the components and connections comprising the ECC. While the figure depicts an AWS-hosted environment, the ECC can likely run on other major cloud providers (e.g., Azure, Google Cloud Platform) or on-premise environments with minor modifications
 
 **Figure 3 – ECC System Tiers**
 ![image](https://user-images.githubusercontent.com/78377530/186260411-9b30f656-9c18-4183-9362-03da847bbd1e.png)
