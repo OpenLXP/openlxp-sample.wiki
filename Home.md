@@ -11,7 +11,7 @@ There are 4 main areas of the OpenLXP project:
 
 The Enterprise Course Catalog (ECC) is a DoD-wide inventory of education and training assets that federate across local DoD networks and data sources, allowing personnel to use a single interface to access these resources, demonstrated in Figure 1 below. By providing a comprehensive catalog of online course content, the ECC will reduce duplications of effort for learners, training administrators, content developers, and acquisition personnel. ADL currently projects a heterogeneous mix of over 500 internal and external learning systems and environments, representing a near-corresponding amount of divergent learning experience metadata formats. An Enterprise Course Catalog should enable discovery of learning resources by DoD learners that enable access to these learning experiences and enable reporting of learning activities accomplished by such learners. 
 
-**Figure 1 - ADL ECC System Architecture review**
+**Figure 1 - ADL ECC System Architecture Overview**
 ![image](https://github.com/OpenLXP/openlxp-sample/assets/27916526/44f6a86c-1c00-4479-be89-54df4219f28d)
 
 ## ADL Enterprise Architecture
